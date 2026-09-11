@@ -84,7 +84,28 @@ final class PocketAPI: NSObject, ASWebAuthenticationPresentationContextProviding
 
     private func decodeError(_ data: Data) throws -> PocketAPIError {
         let value = try? JSONDecoder().decode(ErrorResponse.self, from: data)
-        return .server(value?.error ?? "Server požadavek odmítl")
+        return .server(czechError(value?.error))
+    }
+
+    private func czechError(_ code: String?) -> String {
+        switch code {
+        case "collecting_account_unavailable":
+            "Nejdřív ve webové Invoicey připojte Fio nebo MONETA účet."
+        case "not_collectible":
+            "Tuhle fakturu teď nelze vybrat. Musí být vystavená, nezaplacená a mít připojený účet."
+        case "forbidden":
+            "K téhle akci v workspace nemáte oprávnění."
+        case "not_found":
+            "Záznam se nenašel."
+        case "unauthorized":
+            "Relace vypršela. Připojte účet znovu."
+        case "pocket_unavailable":
+            "Invoicey Pocket je teď nedostupný. Zkuste to za chvíli."
+        case nil, "":
+            "Server požadavek odmítl"
+        default:
+            code ?? "Server požadavek odmítl"
+        }
     }
 
     private static func randomVerifier() -> String {

@@ -8,10 +8,19 @@
 
 /* Begin PBXBuildFile section */
 		002098D29B81EC3A7E9AA14D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 107AD8D7C1ABF30E817F0760 /* RootView.swift */; };
+		056E0C5440A1FF77528E626C /* ReceiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5731D9E6AF2E65F87305CC70 /* ReceiveView.swift */; };
+		1EE2C0E4876A6BFD6102150E /* RecentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B7F0231951B3762950FEE0C /* RecentView.swift */; };
+		203CA07E019E951869CA22BB /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B409A98AC5B39CFCB6657B01 /* Theme.swift */; };
+		26F22EB8CF2DEAC70869E925 /* InboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBF3647E683E8865AA6169D /* InboxView.swift */; };
+		28C0D93726E01BE44079E073 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4BAD45527D755E6F7A29214E /* Assets.xcassets */; };
 		4E707070A2BF5DBB21325310 /* InvoiceyPocketApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E4482702089617B78476867 /* InvoiceyPocketApp.swift */; };
+		504F0FC08E0E902750D51CF3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 20493D0D1AA57B05EAC7D41F /* PrivacyInfo.xcprivacy */; };
 		5D5D563ADE715350249EB66D /* InvoiceyPocketTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C4A4A532DD9CFB8099CA0D2 /* InvoiceyPocketTests.swift */; };
+		6954C475CC0CB65C2E34CF2D /* CollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E533BA06B29EF626D4F5EFF /* CollectionView.swift */; };
+		92D6B74243D6CA7F49B92CD8 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7264819205B1670783ED02F0 /* WelcomeView.swift */; };
 		9F6E6569ADD47910C17DAB37 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7966671889D6EF55B0F867FF /* Keychain.swift */; };
 		CE9D229683A12319E0A89D14 /* PocketStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A78540EF0063D5415DF25DFB /* PocketStore.swift */; };
+		E7E0F43E2C1CFD6DF8D5D258 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D119A04CF5C5CFF0D6091C7 /* SettingsView.swift */; };
 		F02893D57A6C2665452D7653 /* PocketAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DEC3D1DA4F5C47E3B63B986 /* PocketAPI.swift */; };
 		F61BFD63EE5945DC4E7853D9 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8640CFE5142A08DEBB5005CE /* Models.swift */; };
 /* End PBXBuildFile section */
@@ -28,15 +37,24 @@
 
 /* Begin PBXFileReference section */
 		107AD8D7C1ABF30E817F0760 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		1BBF3647E683E8865AA6169D /* InboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxView.swift; sourceTree = "<group>"; };
+		1E533BA06B29EF626D4F5EFF /* CollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionView.swift; sourceTree = "<group>"; };
+		20493D0D1AA57B05EAC7D41F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		2C4A4A532DD9CFB8099CA0D2 /* InvoiceyPocketTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvoiceyPocketTests.swift; sourceTree = "<group>"; };
 		2D348242F5406FFDECD3AA9C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		367C95CBFE860A13E724BB47 /* InvoiceyPocketTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = InvoiceyPocketTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B7F0231951B3762950FEE0C /* RecentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentView.swift; sourceTree = "<group>"; };
+		4BAD45527D755E6F7A29214E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		4E4482702089617B78476867 /* InvoiceyPocketApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvoiceyPocketApp.swift; sourceTree = "<group>"; };
+		5731D9E6AF2E65F87305CC70 /* ReceiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceiveView.swift; sourceTree = "<group>"; };
+		5D119A04CF5C5CFF0D6091C7 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		5DEC3D1DA4F5C47E3B63B986 /* PocketAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketAPI.swift; sourceTree = "<group>"; };
+		7264819205B1670783ED02F0 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
 		7966671889D6EF55B0F867FF /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
 		8640CFE5142A08DEBB5005CE /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		A78540EF0063D5415DF25DFB /* PocketStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketStore.swift; sourceTree = "<group>"; };
-		BCD07A21FDE602CA26A5A458 /* InvoiceyPocket.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = InvoiceyPocket.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B409A98AC5B39CFCB6657B01 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		BCD07A21FDE602CA26A5A458 /* InvoiceyPocket.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InvoiceyPocket.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FF2528380B048B9569B9D518 /* InvoiceyPocket.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = InvoiceyPocket.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -52,6 +70,9 @@
 		2CD63EB217094AACAC4493A0 /* InvoiceyPocket */ = {
 			isa = PBXGroup;
 			children = (
+				4BAD45527D755E6F7A29214E /* Assets.xcassets */,
+				1E533BA06B29EF626D4F5EFF /* CollectionView.swift */,
+				1BBF3647E683E8865AA6169D /* InboxView.swift */,
 				2D348242F5406FFDECD3AA9C /* Info.plist */,
 				FF2528380B048B9569B9D518 /* InvoiceyPocket.entitlements */,
 				4E4482702089617B78476867 /* InvoiceyPocketApp.swift */,
@@ -59,7 +80,13 @@
 				8640CFE5142A08DEBB5005CE /* Models.swift */,
 				5DEC3D1DA4F5C47E3B63B986 /* PocketAPI.swift */,
 				A78540EF0063D5415DF25DFB /* PocketStore.swift */,
+				20493D0D1AA57B05EAC7D41F /* PrivacyInfo.xcprivacy */,
+				5731D9E6AF2E65F87305CC70 /* ReceiveView.swift */,
+				3B7F0231951B3762950FEE0C /* RecentView.swift */,
 				107AD8D7C1ABF30E817F0760 /* RootView.swift */,
+				5D119A04CF5C5CFF0D6091C7 /* SettingsView.swift */,
+				B409A98AC5B39CFCB6657B01 /* Theme.swift */,
+				7264819205B1670783ED02F0 /* WelcomeView.swift */,
 			);
 			path = InvoiceyPocket;
 			sourceTree = "<group>";
@@ -108,6 +135,7 @@
 			buildConfigurationList = AAFDEC288E7A778509FE37DB /* Build configuration list for PBXNativeTarget "InvoiceyPocket" */;
 			buildPhases = (
 				6C1B733A1913E977ECF38267 /* Sources */,
+				FB79C6FACC3CFF3C46CC3837 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -132,9 +160,6 @@
 					D2A34EDFDF8A28CC579B14D6 = {
 						DevelopmentTeam = 72T6DX5YZU;
 					};
-					F3E0C01711A2113CF458A1FD = {
-						DevelopmentTeam = 72T6DX5YZU;
-					};
 				};
 			};
 			buildConfigurationList = 3AC72D5D14A3136831A55B2A /* Build configuration list for PBXProject "InvoiceyPocket" */;
@@ -157,6 +182,18 @@
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		FB79C6FACC3CFF3C46CC3837 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28C0D93726E01BE44079E073 /* Assets.xcassets in Resources */,
+				504F0FC08E0E902750D51CF3 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		5257352838B0E84CEC081B24 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -170,12 +207,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6954C475CC0CB65C2E34CF2D /* CollectionView.swift in Sources */,
+				26F22EB8CF2DEAC70869E925 /* InboxView.swift in Sources */,
 				4E707070A2BF5DBB21325310 /* InvoiceyPocketApp.swift in Sources */,
 				9F6E6569ADD47910C17DAB37 /* Keychain.swift in Sources */,
 				F61BFD63EE5945DC4E7853D9 /* Models.swift in Sources */,
 				F02893D57A6C2665452D7653 /* PocketAPI.swift in Sources */,
 				CE9D229683A12319E0A89D14 /* PocketStore.swift in Sources */,
+				056E0C5440A1FF77528E626C /* ReceiveView.swift in Sources */,
+				1EE2C0E4876A6BFD6102150E /* RecentView.swift in Sources */,
 				002098D29B81EC3A7E9AA14D /* RootView.swift in Sources */,
+				E7E0F43E2C1CFD6DF8D5D258 /* SettingsView.swift in Sources */,
+				203CA07E019E951869CA22BB /* Theme.swift in Sources */,
+				92D6B74243D6CA7F49B92CD8 /* WelcomeView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -194,6 +238,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -267,6 +312,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -283,18 +329,21 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = InvoiceyPocket/InvoiceyPocket.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72T6DX5YZU;
 				INFOPLIST_FILE = InvoiceyPocket/Info.plist;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = me.ditrich.invoicey.pocket;
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -366,18 +415,21 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = InvoiceyPocket/InvoiceyPocket.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 72T6DX5YZU;
 				INFOPLIST_FILE = InvoiceyPocket/Info.plist;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1.0;
+				MARKETING_VERSION = 1.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = me.ditrich.invoicey.pocket;
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
