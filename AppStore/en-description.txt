@@ -1,0 +1,5 @@
+Invoicey Pocket is the in-person receive companion for invoicey.app.
+
+Create a CZK payment request or pick an unpaid issued invoice, show the SPAYD QR, and wait until Invoicey sees the money on a connected Fio or MONETA account. Pocket marks the request paid only after that server-side confirmation.
+
+Pocket does not send money, store bank logins, or edit invoices. Your workspace and bank tokens stay in Invoicey on the web.

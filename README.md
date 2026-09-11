@@ -36,7 +36,15 @@
 
 Invoicey Pocket is currently an internal iPhone build. Open `InvoiceyPocket.xcodeproj` in Xcode, choose the **InvoiceyPocket** scheme, select an iPhone or simulator, and run it.
 
-TestFlight distribution and App Store assets are the next release step. The app requires iOS 17 or newer.
+TestFlight distribution and App Store assets live in `AppStore/`. If pairing, APNs, and the App Store Connect record already exist, ship a **private TestFlight** build (not the public App Store) with:
+
+```bash
+./scripts/apple-finish.sh
+```
+
+That stops after Internal Testing. Screenshots and listing copy in `AppStore/` are for a later public release; do not click Submit for Review.
+
+To start from Apple Developer identifiers instead, run `./scripts/apple-release.sh`.
 
 ---
 

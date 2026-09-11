@@ -1,0 +1,178 @@
+Invoicey Pocket — copy-paste into App Store Connect
+App: Invoicey Pocket   Apple ID 6811001827   Bundle me.ditrich.invoicey.pocket
+Open: https://appstoreconnect.apple.com/apps/6811001827
+
+============================================================
+A. APP INFORMATION  (left sidebar → App Information)
+============================================================
+
+Name: Invoicey Pocket
+Subtitle (CS, max 30): Přijímejte platby osobně
+Subtitle (EN, max 30): Receive payments in person
+
+Primary category: Business
+Secondary category: Finance
+
+Privacy Policy URL: https://invoicey.app/privacy
+Support URL:         https://invoicey.app
+Marketing URL:       https://invoicey.app
+
+Copyright: 2026 Filip Ditrich
+
+============================================================
+B. AGE RATING  (App Information → Age Rating → Edit)
+Expected result: 4+
+Do not override to a higher age. Not a Kids app.
+============================================================
+
+Screen 1 — In-app controls
+  Parental Controls:  UNCHECKED
+  Age Assurance:      UNCHECKED
+  Next
+
+Screen 2 — Capabilities
+  Unrestricted Web Access:              UNCHECKED
+  User-Generated Content:               UNCHECKED
+  Social Media:                          UNCHECKED
+  Social Media Disabled for Users Under 13: UNCHECKED
+  Messaging and Chat:                   UNCHECKED
+  Advertising:                           UNCHECKED
+  Next
+
+Why web is unchecked: pairing opens Safari only to invoicey.app
+login. That is not in-app browsing.
+
+Screen 3 — Mature Themes
+  Profanity or Crude Humor:                 NONE
+  Horror/Fear Themes:                       NONE
+  Alcohol, Tobacco, or Drug Use or References: NONE
+
+Screen 4 — Medical or Wellness
+  Medical or Treatment Information: NONE
+  Health or Wellness Topics:          NONE
+
+Screen 5 — Sexuality or Nudity
+  Mature or Suggestive Themes:       NONE
+  Sexual Content or Nudity:          NONE
+  Graphic Sexual Content and Nudity: NONE
+
+Screen 6 — Violence
+  Cartoon or Fantasy Violence:                      NONE
+  Realistic Violence:                               NONE
+  Prolonged Graphic or Sadistic Realistic Violence:    NONE
+  Guns or Other Weapons:                             NONE
+
+Screen 7 — Chance-Based Activities
+  Gambling:            NONE
+  Simulated Gambling:  NONE
+  Contests:            NONE
+  Loot Boxes:          NONE
+
+Save. Rating should show 4+.
+
+============================================================
+C. ENCRYPTION  (App Information → App Encryption Documentation
+   or the orange "Missing Compliance" on a build)
+============================================================
+
+Info.plist already has ITSAppUsesNonExemptEncryption = false,
+so TestFlight often skips this. If Apple still asks:
+
+  1. Does this app use encryption?                    YES
+     (HTTPS to invoicey.app + iOS Keychain / CryptoKit PKCE)
+
+  2. Does it qualify for exemption 3 (https) or use
+     only encryption already in Apple's OS?         YES
+
+  3. Upload CCATS / French declaration?             NO — not required
+
+Do not say "no encryption at all". HTTPS counts, and is exempt.
+
+============================================================
+D. PRICING AND AVAILABILITY  (sidebar → Pricing and Availability)
+============================================================
+
+Price: Free (0)
+Availability: start with Czechia. Add EU later if you want.
+Tax / DSA trader: answer honestly for Filip Ditrich / Invoicey.
+If Invoicey is a commercial product you sell, you are a trader —
+use the business address already on the Apple account.
+
+============================================================
+E. iOS VERSION 1.0.0  (sidebar → the iOS 1.0.0 version)
+============================================================
+
+Czech is the primary language. Add English via Localizations.
+
+Screenshots: drag the files from
+  AppStore/iphone-6.9/
+onto the 6.9" iPhone slot, in this order:
+  01-welcome.png
+  02-receive.png
+  03-collection.png
+  04-paid.png
+  05-history.png
+
+Required size is 1320 × 2868. Those files are already that size.
+
+--- Czech ---
+
+Promotional Text (max 170):
+QR kód, živé potvrzení z Fio nebo MONETA a hotovo. Pocket přijímá platby osobně — Invoicey hlídá účet.
+
+Description:
+Invoicey Pocket je doplněk k invoicey.app pro příjem plateb na místě.
+
+Vytvořte výzvu v korunách nebo vyberte vystavenou nezaplacenou fakturu, ukažte SPAYD QR a počkejte, až Invoicey uvidí peníze na připojeném Fio nebo MONETA účtu. Teprve potom Pocket ukáže Zaplaceno.
+
+Pocket neposílá peníze, neukládá bankovní přihlášení a nespravuje faktury. Účet, workspace a bankovní token zůstávají ve webové Invoicey.
+
+Keywords (max 100, no spaces after commas):
+faktura,QR,platba,SPAYD,Invoicey,Fio,MONETA,přijmout,faktury
+
+What's New:
+První verze. Výzva k platbě, QR, nezaplacené faktury a potvrzení po připsání na účet.
+
+--- English ---
+
+Promotional Text (max 170):
+Show a SPAYD QR, then let Invoicey confirm the money on your Fio or MONETA account. Pocket is receive-only.
+
+Description:
+Invoicey Pocket is the in-person receive companion for invoicey.app.
+
+Create a CZK payment request or pick an unpaid issued invoice, show the SPAYD QR, and wait until Invoicey sees the money on a connected Fio or MONETA account. Pocket marks the request paid only after that server-side confirmation.
+
+Pocket does not send money, store bank logins, or edit invoices. Your workspace and bank tokens stay in Invoicey on the web.
+
+Keywords:
+invoice,QR,payment,SPAYD,Invoicey,Fio,MONETA,receive,Czech
+
+What's New:
+First release. Payment requests, QR, unpaid invoices, and a paid state after bank settlement.
+
+============================================================
+F. APP REVIEW NOTES  (version page → App Review Information)
+============================================================
+
+Sign-in: the app has no password. Tap Připojit účet Invoicey.
+That opens invoicey.app in Safari. Sign in with Google or GitHub,
+choose a workspace, approve Connect this iPhone. Callback is
+invoicey-pocket://oauth.
+
+Demo account: a reviewer can use their own Invoicey account if they
+can complete Google/GitHub OAuth. If not, contact
+filip@invoicey.app (or the email on the Apple account) for a
+temporary workspace with a Fio/MONETA connection.
+
+The app cannot show a QR without a paired workspace and a CZK
+receiving account.
+
+============================================================
+G. YOU DO NOT NEED
+============================================================
+
+iPad screenshots — this build is iPhone-only.
+A second 6.3" screenshot set — Apple will scale 6.9".
+A custom encryption form, CCATS, or French notification.
+Checking Unrestricted Web Access (that would force 16+).

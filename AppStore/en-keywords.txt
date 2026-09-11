@@ -1,0 +1,1 @@
+invoice,QR,payment,SPAYD,Invoicey,Fio,MONETA,receive,Czech

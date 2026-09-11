@@ -1,0 +1,1 @@
+Show a SPAYD QR, then let Invoicey confirm the money on your Fio or MONETA account. Pocket is receive-only.

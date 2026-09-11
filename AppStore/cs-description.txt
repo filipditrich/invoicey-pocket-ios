@@ -1,0 +1,5 @@
+Invoicey Pocket je doplněk k invoicey.app pro příjem plateb na místě.
+
+Vytvořte výzvu v korunách nebo vyberte vystavenou nezaplacenou fakturu, ukažte SPAYD QR a počkejte, až Invoicey uvidí peníze na připojeném Fio nebo MONETA účtu. Teprve potom Pocket ukáže Zaplaceno.
+
+Pocket neposílá peníze, neukládá bankovní přihlášení a nespravuje faktury. Účet, workspace a bankovní token zůstávají ve webové Invoicey.
