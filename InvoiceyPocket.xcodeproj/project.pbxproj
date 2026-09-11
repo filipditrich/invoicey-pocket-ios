@@ -1,0 +1,417 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		002098D29B81EC3A7E9AA14D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 107AD8D7C1ABF30E817F0760 /* RootView.swift */; };
+		4E707070A2BF5DBB21325310 /* InvoiceyPocketApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E4482702089617B78476867 /* InvoiceyPocketApp.swift */; };
+		5D5D563ADE715350249EB66D /* InvoiceyPocketTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C4A4A532DD9CFB8099CA0D2 /* InvoiceyPocketTests.swift */; };
+		9F6E6569ADD47910C17DAB37 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7966671889D6EF55B0F867FF /* Keychain.swift */; };
+		CE9D229683A12319E0A89D14 /* PocketStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A78540EF0063D5415DF25DFB /* PocketStore.swift */; };
+		F02893D57A6C2665452D7653 /* PocketAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DEC3D1DA4F5C47E3B63B986 /* PocketAPI.swift */; };
+		F61BFD63EE5945DC4E7853D9 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8640CFE5142A08DEBB5005CE /* Models.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		729F822139BDF566902D08D2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9A923CF3E78296E0F21CF297 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F3E0C01711A2113CF458A1FD;
+			remoteInfo = InvoiceyPocket;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		107AD8D7C1ABF30E817F0760 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		2C4A4A532DD9CFB8099CA0D2 /* InvoiceyPocketTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvoiceyPocketTests.swift; sourceTree = "<group>"; };
+		2D348242F5406FFDECD3AA9C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		367C95CBFE860A13E724BB47 /* InvoiceyPocketTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = InvoiceyPocketTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4E4482702089617B78476867 /* InvoiceyPocketApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvoiceyPocketApp.swift; sourceTree = "<group>"; };
+		5DEC3D1DA4F5C47E3B63B986 /* PocketAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketAPI.swift; sourceTree = "<group>"; };
+		7966671889D6EF55B0F867FF /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		8640CFE5142A08DEBB5005CE /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A78540EF0063D5415DF25DFB /* PocketStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketStore.swift; sourceTree = "<group>"; };
+		BCD07A21FDE602CA26A5A458 /* InvoiceyPocket.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = InvoiceyPocket.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF2528380B048B9569B9D518 /* InvoiceyPocket.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = InvoiceyPocket.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0F184C3C7DB125E4417F5F55 /* InvoiceyPocketTests */ = {
+			isa = PBXGroup;
+			children = (
+				2C4A4A532DD9CFB8099CA0D2 /* InvoiceyPocketTests.swift */,
+			);
+			path = InvoiceyPocketTests;
+			sourceTree = "<group>";
+		};
+		2CD63EB217094AACAC4493A0 /* InvoiceyPocket */ = {
+			isa = PBXGroup;
+			children = (
+				2D348242F5406FFDECD3AA9C /* Info.plist */,
+				FF2528380B048B9569B9D518 /* InvoiceyPocket.entitlements */,
+				4E4482702089617B78476867 /* InvoiceyPocketApp.swift */,
+				7966671889D6EF55B0F867FF /* Keychain.swift */,
+				8640CFE5142A08DEBB5005CE /* Models.swift */,
+				5DEC3D1DA4F5C47E3B63B986 /* PocketAPI.swift */,
+				A78540EF0063D5415DF25DFB /* PocketStore.swift */,
+				107AD8D7C1ABF30E817F0760 /* RootView.swift */,
+			);
+			path = InvoiceyPocket;
+			sourceTree = "<group>";
+		};
+		58E60CF677C18D9185DBBEA9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BCD07A21FDE602CA26A5A458 /* InvoiceyPocket.app */,
+				367C95CBFE860A13E724BB47 /* InvoiceyPocketTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6192FAB3FB1B3D547A3C9C01 = {
+			isa = PBXGroup;
+			children = (
+				2CD63EB217094AACAC4493A0 /* InvoiceyPocket */,
+				0F184C3C7DB125E4417F5F55 /* InvoiceyPocketTests */,
+				58E60CF677C18D9185DBBEA9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D2A34EDFDF8A28CC579B14D6 /* InvoiceyPocketTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 373767175293F91E93AA8CBA /* Build configuration list for PBXNativeTarget "InvoiceyPocketTests" */;
+			buildPhases = (
+				5257352838B0E84CEC081B24 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F18F9A89FCA4ACE20BCFC20A /* PBXTargetDependency */,
+			);
+			name = InvoiceyPocketTests;
+			packageProductDependencies = (
+			);
+			productName = InvoiceyPocketTests;
+			productReference = 367C95CBFE860A13E724BB47 /* InvoiceyPocketTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F3E0C01711A2113CF458A1FD /* InvoiceyPocket */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAFDEC288E7A778509FE37DB /* Build configuration list for PBXNativeTarget "InvoiceyPocket" */;
+			buildPhases = (
+				6C1B733A1913E977ECF38267 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InvoiceyPocket;
+			packageProductDependencies = (
+			);
+			productName = InvoiceyPocket;
+			productReference = BCD07A21FDE602CA26A5A458 /* InvoiceyPocket.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9A923CF3E78296E0F21CF297 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D2A34EDFDF8A28CC579B14D6 = {
+						DevelopmentTeam = 72T6DX5YZU;
+					};
+					F3E0C01711A2113CF458A1FD = {
+						DevelopmentTeam = 72T6DX5YZU;
+					};
+				};
+			};
+			buildConfigurationList = 3AC72D5D14A3136831A55B2A /* Build configuration list for PBXProject "InvoiceyPocket" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6192FAB3FB1B3D547A3C9C01;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 58E60CF677C18D9185DBBEA9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F3E0C01711A2113CF458A1FD /* InvoiceyPocket */,
+				D2A34EDFDF8A28CC579B14D6 /* InvoiceyPocketTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5257352838B0E84CEC081B24 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5D5D563ADE715350249EB66D /* InvoiceyPocketTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6C1B733A1913E977ECF38267 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E707070A2BF5DBB21325310 /* InvoiceyPocketApp.swift in Sources */,
+				9F6E6569ADD47910C17DAB37 /* Keychain.swift in Sources */,
+				F61BFD63EE5945DC4E7853D9 /* Models.swift in Sources */,
+				F02893D57A6C2665452D7653 /* PocketAPI.swift in Sources */,
+				CE9D229683A12319E0A89D14 /* PocketStore.swift in Sources */,
+				002098D29B81EC3A7E9AA14D /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F18F9A89FCA4ACE20BCFC20A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F3E0C01711A2113CF458A1FD /* InvoiceyPocket */;
+			targetProxy = 729F822139BDF566902D08D2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		34EF054B8DFDCBC1FFA825BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = me.ditrich.invoicey.pocket.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/InvoiceyPocket.app/InvoiceyPocket";
+			};
+			name = Debug;
+		};
+		49D87C2035F9CF69430CEA33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 72T6DX5YZU;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6305FE1106C745186943C563 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = me.ditrich.invoicey.pocket.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/InvoiceyPocket.app/InvoiceyPocket";
+			};
+			name = Release;
+		};
+		834E1658F70449FAD51572DF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = InvoiceyPocket/InvoiceyPocket.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = InvoiceyPocket/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = me.ditrich.invoicey.pocket;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A8A646B6A0EF5854D1D41B99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 72T6DX5YZU;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FC7CB71A4CFD38B7A3477492 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = InvoiceyPocket/InvoiceyPocket.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = InvoiceyPocket/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = me.ditrich.invoicey.pocket;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		373767175293F91E93AA8CBA /* Build configuration list for PBXNativeTarget "InvoiceyPocketTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				34EF054B8DFDCBC1FFA825BD /* Debug */,
+				6305FE1106C745186943C563 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3AC72D5D14A3136831A55B2A /* Build configuration list for PBXProject "InvoiceyPocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8A646B6A0EF5854D1D41B99 /* Debug */,
+				49D87C2035F9CF69430CEA33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AAFDEC288E7A778509FE37DB /* Build configuration list for PBXNativeTarget "InvoiceyPocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC7CB71A4CFD38B7A3477492 /* Debug */,
+				834E1658F70449FAD51572DF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9A923CF3E78296E0F21CF297 /* Project object */;
+}
