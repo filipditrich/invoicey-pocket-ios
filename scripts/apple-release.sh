@@ -186,7 +186,7 @@ finish() {
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 ENV_FILE="$ROOT/.apple-release.env"
-INVOICEY_ROOT="$(cd "$ROOT/../inveoiceyai" 2>/dev/null && pwd || true)"
+INVOICEY_ROOT="$(cd "$ROOT/../platform" 2>/dev/null && pwd || true)"
 TOTAL_STAGES=10
 
 banner "Invoicey Pocket · Apple release"
